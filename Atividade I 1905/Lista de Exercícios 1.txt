@@ -1,0 +1,48 @@
+Lista de Exercícios 1
+
+Nome: Breno Souza
+Instituição: Instituto Federal de Educação, Ciência e Tecnologia da Bahia
+Bacharelado em Sistemas de Informação
+Matéria: Linguagem de Programação II
+
+1) O que é um paradigma de programação?
+Um paradigma de programação é o método ou estilo que orienta a forma em que o programador estrutura ou pensa a solução de um problema utilizando o código.
+
+2) Cite os principais paradigmas de programação?
+Os principais paradigmas incluem Orientação a Objetos e Procedimental.
+
+3) O que é programação orientada a objetos? E quais suas vantagens?
+É um paradigma baseado na modelagem de entidades chamadas de "objetos", que reúnem atributos e métodos.
+Entre as vantagens, temos a reutilização de código, aumento da modularidade, simplificação da manutenção de sistemas.
+
+4) O que é abstração?
+É o processo de esconder as complexidades técnicas do sistema e expor o necessário pro usuário
+
+5) O que é uma classe?
+Uma classe é um "molde" ou modelo que define os atributos e os métodos comuns a um grupo de objetos. Os objetos são instâncias dessa classe.
+
+6) Identifique características e comportamentos dos objetos ilustrados nas figuras abaixo
+
+- Carro
+Atributos: Marca, Modelo, Cor, Placa.
+Comportamento: Acelerar, Frear, Curva para a esquerda, Curva para a direita.
+
+- Celular
+Atributos: Marca, Modelo.
+Comportamentos: Ligar, Fazer Chamada, Enviar Mensagem, Baixar Aplicativo, Desligar, Reiniciar
+
+- Cão
+Atributos: Raça, Idade, Cor, Peso
+Comportamentos: Correr, Latir, Comer, Dormir, Andar.
+
+- Professor
+Atributos: Titulação, Matrícula, Disciplina.
+Comportamentos: Ensinar, Avaliar, Planejar Aula, Responder Dúvidas, Verificar Presença.
+
+-Televisão
+Atributos: Marca, Modelo, Tamanho.
+Comportamentos: Ligar, Mudar Volume, Desligar, Trocar Canal, Trocar Dispositivo de Entrada.
+
+- Disquete:
+Atributos: Capacidade, Status, Tamanho.
+Comportamentos: Armazenar Dados, Ler dados.
