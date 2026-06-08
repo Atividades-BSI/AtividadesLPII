@@ -1,0 +1,47 @@
+Respostas Teoricas - Atividades POO LPII
+
+
+Atividade 1
+a) Universidade e Departamentos: Composicao. Os departamentos nao existem de forma independente da universidade no sistema.
+b) Computador e Processador: Agregacao. O processador e uma parte do computador, mas funciona de forma independente e pode ser trocado por outro.
+c) Professor e Projetor: Agregacao. O professor apenas utiliza o projetor, sendo que ambos existem separadamente.
+d) Carro e Motor: Composicao. No modelo, o carro precisa do motor para ser considerado funcional.
+e) Cliente e Enderecos: Composicao. Se o cadastro do cliente for excluido, o endereco dele fica sem utilidade no banco de dados e tambem deve ser removido.
+Destruicao: Na composicao, quando o objeto principal e destruido, os componentes sao destruidos junto. Na agregacao, os componentes continuam existindo no sistema.
+
+Atividade 2
+Composicao entre Livro e Exemplar, pois o exemplar fisico so existe se tiver a obra principal vinculada. Agregacao entre Emprestimo, Funcionario e Exemplar, porque se o emprestimo for cancelado, o funcionario e o exemplar continuam registrados no sistema.
+
+Atividade 3
+A vantagem da heranca e evitar a repeticao de codigo. Os dados basicos como nome e cpf ficam centralizados na classe Pessoa. Assim, as classes Aluno e Professor apenas herdam esses atributos, o que facilita a manutencao.
+
+Atividade Integrada - Parte A
+Questao 1: As classes sao Paciente, Prontuario, Medico, Enfermeiro, Consulta e Pessoa.
+Questao 2: Pessoa tem nome, cpf e dataNascimento. Paciente tem numeroConvenio. Medico tem crm e especialidade. Enfermeiro tem coren e turno. Prontuario tem historicoClinico e tipoSanguineo. Consulta tem dataHora e observacao.
+Questao 3: O paciente possui um prontuario. A consulta registra o medico responsavel e e associada ao paciente. Os profissionais e pacientes herdam os dados da classe Pessoa.
+
+Questao 4:
+Composicao: Paciente e Prontuario, pois a especificacao exige que todo paciente possua um prontuario obrigatoriamente.
+Agregacao: Consulta e Medico, porque o medico deve continuar existindo no sistema mesmo que a consulta seja removida.
+Heranca: Medico e Enfermeiro herdam de Pessoa, pois sao pessoas que trabalham no hospital e possuem caracteristicas proprias.
+
+Questao 5: A heranca reduz a duplicacao porque o cadastro basico de pessoas fica em apenas um lugar. Dessa forma, nao e necessario reescrever os mesmos atributos e metodos para medico, enfermeiro e paciente isoladamente.
+
+Entregavel 5 - Relatorio Explicativo
+
+* Encapsulamento: Aplicado ao declarar todos os atributos das classes como private, restringindo o acesso direto.
+
+
+* Heranca: Utilizada na hierarquia onde Paciente, Medico e Enfermeiro possuem a classe Pessoa como superclasse.
+
+
+* Composicao: Garantida ao fazer com que todo objeto Paciente instancie um objeto Prontuario obrigatoriamente.
+
+
+* Agregacao: Aplicada na Consulta, que armazena apenas uma referencia para o objeto do Medico.
+
+
+* Sobrescrita: O metodo exibirPerfil() foi redefinido em cada classe para mostrar dados especificos (como exibir o CRM no medico e o COREN no enfermeiro).
+
+
+* Sobrecarga: O metodo agendarConsulta() foi implementado de varias formas na mesma classe, alterando apenas a assinatura dos parametros recebidos.

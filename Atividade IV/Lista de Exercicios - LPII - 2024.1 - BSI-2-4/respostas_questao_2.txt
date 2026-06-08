@@ -1,0 +1,10 @@
+Respostas da Questao 2 - Linguagem de Programacao II
+
+a) O que acontece quando a acao da linha 5 e executada?
+A linha 5 cria um novo objeto na classe Funcionário, com o construtor acionado para inicializar o objeto, preenchendo o nome, salário base e horas trabalhandas sendo informados nos parâmetros.
+
+b) Porque construcao das linhas 7 e 8 e permitida?
+Porque os atributos numRG e cpf não foram encapsulados. Pois a atividade não exigiu modificadores de acesso restritivos para esses atributos em específico, sendo eles public no código e tendo sua visibilidade aberta.
+
+c) Nas linhas 9 e 10, acessamos os atributos salario e matricula do funcionario. Essa construcao implementada nas linhas 9 e 10 e permitida pelo objeto funcionario? Justifique a sua resposta.
+Nao é permitida e gera erros no código. Pois o pdf da atividade exige anteriormente o encapsulamento dos atributos salario e matricula para que não sejam modificados ou vistos pelos usuários da classe, sendo eles declarados como private.
